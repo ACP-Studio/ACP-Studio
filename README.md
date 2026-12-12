@@ -22,17 +22,25 @@
 
 ## 🚀 Who is Zeyad? (About Me)
 
-#### 📱 **Founder of [ACP-Studio](https://acp-studio.github.io/ACP-Studio-Site/):** Now an app production studio, designing, building, and publishing apps, while still simplifying complex programming concepts for the Arab community through high-quality visual content.
+#### 📱 **Founder of [ACP-Studio](https://acp-studio.github.io/ACP-Studio-Site/):** Now an app production studio, designing, building, and publishing apps, while still simplifying complex programming concepts for the Arab community through high-quality visual content. Every app I make starts as an idea on paper and ends as a finished product that people can install and use, and I share and explain the journey along the way.
 
-#### 🧠 **C++ Enthusiast:** Writing clean, OOP-centric code with a massive focus on **Validation**. My goal is to build "Bulletproof" apps and systems that don't fail under pressure.
+#### 🧠 **C++ Enthusiast:** Writing clean, OOP-centric code with a massive focus on **Validation**. My goal is to build "Bulletproof" apps and systems that don't fail under pressure. C++ taught me to think about structure, memory, and performance, and that mindset follows me into every language and every app I build, from Python tools to Flutter interfaces.
+
+#### 🎥 **Content Creator:** Through ACP Studio on YouTube and Instagram, I turn code into clear visual lessons. I don't only show what works, I explain why it works, so beginners can learn the right way from day one.
+
+#### 🌍 **Built for Real People:** I design apps to be simple, fast, and reliable, with real users in mind and not only developers. A great app should feel easy to use even when the code behind it is complex.
 
 ---
 
 ## 🏛️ The ACP Protocol (My Mindset)
 
-#### 📐 **Planning is Key:** In **ACP Studio**, we don't code by "luck." Every line of every app has a purpose. Solid planning saves hours of painful debugging.
+#### 📐 **Planning is Key:** In **ACP Studio**, we don't code by "luck." Every line of every app has a purpose. Solid planning saves hours of painful debugging. Before I open the editor, I define what the app should do, how its parts connect, and what could go wrong. A clear plan means cleaner code, fewer surprises, and apps that are easy to grow and maintain.
 
-#### 🎬 **Quality Over Everything:** From the first line of code to the final app release, I ensure every detail is polished to perfection.
+#### 🛡️ **Validation First:** Every input is checked, every edge case is handled, and every error is caught with a clear message. An app should never crash because of something a user typed or tapped.
+
+#### 🎬 **Quality Over Everything:** From the first line of code to the final app release, I ensure every detail is polished to perfection. That includes the interface, the icons, the animations, the performance, and how the app is presented. If it isn't good enough to be proud of, it isn't ready to be published.
+
+#### 🔁 **Always Improving:** An app is never really finished. I listen to feedback, fix issues quickly, and release updates so each version is better than the last.
 
 ---
 
