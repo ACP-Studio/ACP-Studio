@@ -1,38 +1,91 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00599C&height=200&section=header&text=ACP%20Studio&fontSize=80&subText=C++%20Architect%20&%20Tech%20Content%20Creator&subFontSize=25&animation=Twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00599C&height=200&section=header&text=ACP%20Studio&fontSize=80&subText=App%20Productions%20-%20Built%20on%20Solid%20Architecture&subFontSize=25&animation=Twinkling" />
 
-  <h1>👋 Hi, I'm Zeyad</h1>
-  
-  <h2>👨‍💻 | C++ Developer | Tech Content Creator</h2>
-  
+  <h1>📱 Zeyad's App Productions</h1>
+
+  <h2>🏭 Apps designed, built, and shipped by ACP Studio</h2>
+
   <br>
 
   <h3>
-    <b>"Programming isn't just about lines that work—it's about Architecture. If the foundation is weak, the system collapses at the first bug."</b>
+    <b>"An app isn't just screens that work—it's Architecture. If the foundation is weak, the product collapses at the first bug."</b>
   </h3>
 
   <br>
   <p>
-    <a href="https://www.youtube.com/@ACP-Studios" target="_blank"><img src="https://img.shields.io/badge/YouTube-ACP%20Studio-FF0000?style=flat-square&logo=youtube&logoColor=white" hieght="50" width="200" /></a>
-    <a href="https://www.instagram.com/acp__studio" target="_blank"><img src="https://img.shields.io/badge/Instagram-@ZEYAD_ADEL_OMAR-E4405F?style=flat-square&logo=instagram&logoColor=white" width="300" hieght="50" /></a>
+    <img src="https://img.shields.io/badge/Apps%20Published-Growing-00599C?style=flat-square&logo=googleplay&logoColor=white" />
+    <img src="https://img.shields.io/badge/Status-In%20Production-2EA44F?style=flat-square" />
+    <img src="https://img.shields.io/badge/Built%20With-Flutter%20%7C%20Python%20%7C%20C++-6C3CE0?style=flat-square" />
+  </p>
+
+  <p>
+    <a href="https://www.youtube.com/@ACP-Studios" target="_blank"><img src="https://img.shields.io/badge/YouTube-ACP%20Studio-FF0000?style=flat-square&logo=youtube&logoColor=white" height="50" width="200" /></a>
+    <a href="https://www.instagram.com/acp__studio" target="_blank"><img src="https://img.shields.io/badge/Instagram-@ZEYAD_ADEL_OMAR-E4405F?style=flat-square&logo=instagram&logoColor=white" width="300" height="50" /></a>
   </p>
 </div>
 
 ---
 
-## 🚀 Who is Zeyad? (About Me)
+## 🏭 About the Studio
 
-#### 🎥 **Founder of [ACP-Studio](https://acp-studio.github.io/ACP-Studio-Site/):** Dedicated to simplifying complex programming concepts for the Arab community through high-quality visual content.
+#### 🎬 **ACP Studio** is my production line for apps: every app starts as a plan, goes through careful building and testing, and ends as a polished product people can actually install and use.
 
-#### 🧠 **C++ Enthusiast:** Writing clean, OOP-centric code with a massive focus on **Validation**. My goal is to build "Bulletproof" systems that don't fail under pressure.
+#### 🧠 **One studio, many apps:** Each app lives in its own repository with its own README, screenshots, and release notes. This page is the main catalog that links them all together.
 
 ---
 
-## 🏛️ The ACP Protocol (My Mindset)
+## 📱 Featured Apps
 
-#### 📐 **Planning is Key:** In **ACP Studio**, we don't code by "luck." Every line has a purpose. Solid planning saves hours of painful debugging.
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>📲 App Name #1</h3>
+      <p>One-line description of what this app does and who it is for.</p>
+      <p><b>Platform:</b> Android · iOS · Windows</p>
+      <p><b>Status:</b> ✅ Published</p>
+      <p><a href="#">🔗 Repository</a> · <a href="#">⬇️ Download</a></p>
+    </td>
+    <td align="center" width="33%">
+      <h3>📲 App Name #2</h3>
+      <p>One-line description of what this app does and who it is for.</p>
+      <p><b>Platform:</b> Android · iOS · Windows</p>
+      <p><b>Status:</b> 🧪 Beta</p>
+      <p><a href="#">🔗 Repository</a> · <a href="#">⬇️ Download</a></p>
+    </td>
+    <td align="center" width="33%">
+      <h3>📲 App Name #3</h3>
+      <p>One-line description of what this app does and who it is for.</p>
+      <p><b>Platform:</b> Android · iOS · Windows</p>
+      <p><b>Status:</b> 🛠️ In Development</p>
+      <p><a href="#">🔗 Repository</a></p>
+    </td>
+  </tr>
+</table>
 
-#### 🎬 **Quality Over Everything:** From the final code render to the final video export, I ensure every detail is polished to perfection.
+---
+
+## 🗂️ Production Line
+
+| App | Description | Built With | Status | Link |
+|-----|-------------|------------|--------|------|
+| **App Name #1** | Short description | Flutter | ✅ Published | [Repo](#) |
+| **App Name #2** | Short description | Python | 🧪 Beta | [Repo](#) |
+| **App Name #3** | Short description | C++ | 🛠️ In Development | [Repo](#) |
+| **App Name #4** | Short description | Flutter | 💡 Planned | Coming soon |
+
+> 🟢 **Status guide:** ✅ Published · 🧪 Beta · 🛠️ In Development · 💡 Planned
+
+---
+
+## 🏛️ The ACP Protocol (How Every App Is Made)
+
+#### 📐 **1. Plan:** No app starts with "luck." Every feature has a purpose, and solid planning saves hours of painful debugging.
+
+#### 🧱 **2. Build:** Clean, well-structured code with a strong focus on **Validation**, so the app stays bulletproof under pressure.
+
+#### 🧪 **3. Test:** Every app is tested before release, and edge cases are handled before users find them.
+
+#### 🚀 **4. Publish:** A polished release with clear screenshots, a proper README, and a download link.
 
 ---
 
