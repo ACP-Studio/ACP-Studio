@@ -13,7 +13,7 @@
 
   <br>
   <p>
-    <a href="https://www.youtube.com/@ACP-Studios" target="_blank"><img src="https://img.shields.io/badge/YouTube-ACP%20Studio-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube: ACP Studio" /></a>
+    <a href="https://www.youtube.com/@ACP-Studios" target="_blank"><img src="https://img.shields.io/badge/YouTube-ACP%40Studio-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube: ACP Studio" /></a>
     &nbsp;
     <a href="https://www.instagram.com/acp_studio_" target="_blank"><img src="https://img.shields.io/badge/Instagram-%40acp__studio-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram: @acp__studio" /></a>
   </p>
@@ -75,9 +75,9 @@
 
 ## 🌐 Contact With Us
 <p align="center">
-  <a href="https://www.youtube.com/@ACP-Studios"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/youtube-icon.svg" alt="YouTube" height="50" width="50" /></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/acp_studio_/"><img src="https://cdn.simpleicons.org/instagram/FF0069" alt="Instagram" height="37" width="37" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/ACP-Studio/ACP-Studio"><img src="https://cdn.simpleicons.org/github/9E95B7" alt="GitHub" height="35" width="35" /></a>
+  <a href="https://www.youtube.com/@ACP-Studios"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/youtube-icon.svg" alt="YouTube" height="45" width="45" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/ACP-Studio/ACP-Studio"><img src="https://cdn.simpleicons.org/github/9E95B7" alt="GitHub" height="40" width="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/acp_studio_/"><img src="https://cdn.simpleicons.org/instagram/FF0069" alt="Instagram" height="35" width="35" /></a>&nbsp;&nbsp;
 </p>
 
 <br>
@@ -94,20 +94,20 @@ ACP-StudioTeam :
 
 <table>
   <tr>
-    <td align="center" width="40%">
-      <img src="https://github.com/ACP-Studio.png" width="130" alt="Zeyad Adel" /><br><br>
-      <b>Zeyad Adel</b><br>
-      <sub>Egypt</sub><br>
-      <sub>Developer & CEO</sub><br><br>
-      <a href="https://github.com/ACP-Studio">GitHub</a> ·
-      <a href="https://www.instagram.com/zeyad_adel_omar/">Instagram</a>
-    </td>
-    <td align="center" width="40%">
-      <img src="https://github.com/ACP-Studio.png" width="130" alt="Reza Shahid" /><br><br>
+    <td align="center" width="50%">
+      <img src="https://img.icons8.com/?size=100&id=oAWf42AQr7KD&format=png&color=ffffff" width="90" alt="Reza Shahid" /><br><br>
       <b>Reza Shahid</b><br>
       <sub>turkey</sub><br>
       <sub>Figma Designer & CFO</sub><br><br>
       <a href="https://www.instagram.com/_reza_shahid_/">Instagram</a>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://img.icons8.com/?size=100&id=oAWf42AQr7KD&format=png&color=ffffff" width="90" alt="Zeyad Adel" /><br><br>
+      <b>Zeyad Adel</b><br>
+      <sub>Egypt</sub><br>
+      <sub>Developer & CEO</sub><br><br>
+      <a href="https://github.com/ACP-Studio">GitHub</a>
+      <a href="https://www.instagram.com/zeyad_adel_omar/">Instagram</a>
     </td>
   </tr>
 </table>
